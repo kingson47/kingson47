@@ -1,16 +1,20 @@
-## Hi there 👋
+[README.md](https://github.com/user-attachments/files/36736244/README.md)
+# Chow Kingson
 
-<!--
-**kingson47/kingson47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Electrical Engineering student at NUS, with a second major in Applied AI. Looking for graduate software and AI/ML engineering roles starting in 2027.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[AI Dashboard Agent](https://github.com/kingson47/AI-Dashboard-Agent)**: turns a CSV or Excel file into a dashboard using rule-based KPI and chart selection, with Claude API insights and a rule-based fallback. Python, Streamlit, Plotly.
+
+**Football analytics and ML research platform** (private): tests forecasting models on historical fixtures with time-aware evaluation. A public write-up is planned.
+
+**Capstone: computer vision for vertical farming** (in progress): comparing YOLO models for bok choy monitoring.
+
+## Tools
+
+Python, pandas, SQL, PyTorch, scikit-learn, Ultralytics YOLO, Git, Linux
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/kingson-chow-583949256) · kingsonchow@u.nus.edu
